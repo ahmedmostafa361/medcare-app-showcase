@@ -107,7 +107,7 @@ The backend's guarantees only hold if the client respects them, so the app was b
 
 ## Testing & delivery
 
-- **Backend:** 646 tests running through the real Express app against a real PostgreSQL database, with no mocks. They cover authentication, authorization, appointment concurrency, idempotency, time zones, medical records, prescriptions and security behavior.
+- **Backend:** 894 automated tests: 600 integration tests, most of them running through the real Express app against a real PostgreSQL database, and 294 unit tests. No mocking library is used.
 - **Flutter:** 1,400+ unit, Cubit, widget and integration tests.
 - **CI:** GitHub Actions runs lint → typecheck → tests → build on every push and pull request.
 - **Releases:** a deliberate deploy pipeline runs the full CI job, applies database migrations, verifies the schema, and only then deploys that exact commit.
